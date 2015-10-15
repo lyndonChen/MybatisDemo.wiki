@@ -1,8 +1,11 @@
-### MybatisDemo mybatis+SpringMvc 框架简单整合
-1、框架仅用于熟悉mybatis和spring整合配置
-使用SpringMvc 框架整合mybatis+mysql搭建的一个简单demo
+# 该demo通过整合spring mvc框架搭建的一个demo
 
-2、同时在demo中添加了三种种spring mvc多视图解决方案,具体看webapp/WEB-INF/mvc-dispatcher-servlet.xml：
+# 供解决和研究spring mvc项目开发中遇到的问题和新技术
+
+
+1、整合mybatis 练习spring mvc +mybatis 框架搭建
+
+2、添加了三种种spring mvc多视图解决方案，熟悉mybatis多视图配置,具体看webapp/WEB-INF/mvc-dispatcher-servlet.xml：
 ```sql
 <!-- 多视图配置 -->
     <!--
