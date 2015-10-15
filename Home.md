@@ -1,6 +1,6 @@
 # 该demo通过整合spring mvc框架搭建的一个demo
 
-# 供解决和研究spring mvc项目开发中遇到的问题和新技术
+# 供解决和研究spring mvc项目开发中遇到的问题和技术难点
 
 
 1、整合mybatis 练习spring mvc +mybatis 框架搭建
